@@ -11,7 +11,7 @@
 
 
 
-**This repository contains the implementation code for our research on uncertain multi-range search based on B+ trees. The core functionality includes:**
+**We provide versions of PNN-LSH for external memory construction and querying.This repository contains the implementation code for our research on uncertain multi-range search based on B+ trees. The core functionality includes:**
 
 
 
