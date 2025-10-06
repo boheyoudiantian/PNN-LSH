@@ -123,6 +123,18 @@
 
 
 
+audio: http://cs.princeton.edu/cass/audio.tar.gz
+
+sun: http://groups.csail.mit.edu/vision/SUN/
+
+enron: http://www.cs.cmu.edu/enron/
+
+sift: http://corpus-texmex.irisa.fr/
+
+msong: http://labrosa.ee.columbia.edu/millionsong/
+
+deep: https://big-ann-benchmarks.com/
+
 
 
 
